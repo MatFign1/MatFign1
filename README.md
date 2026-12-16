@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/llMat1/llMat1/main/sasuke.jpg" width="100%" alt="banner"/>
+  <img src="https://raw.githubusercontent.com/llMat1/llMat1/main/sasuke.jpg" width="800px" alt="banner"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=2000&color=8B0000&center=true&vCenter=true&width=1000&lines=Uchiha+Sasuke;Fear+the+old+blood.;Seek+Paleblood+to+transcend+the+Hunt." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=200&color=8B0000&center=true&vCenter=true&width=1000&lines=Uchiha+Sasuke;Won't+you+join+me+in+death?.;Seek+Paleblood+to+transcend+the+Hunt." alt="Typing SVG"/>
 </div>
 
 <table>
