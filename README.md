@@ -6,8 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=2000&color=8B0000&center=true&vCenter=true&width=1000&lines=Uchiha+Sasuke;Fear+the+old+blood.;Seek+Paleblood+to+transcend+the+Hunt." alt="Typing SVG"/>
 </div>
 
----
-
 <table>
   <tr>
     <td valign="top" width="60%">
@@ -36,8 +34,6 @@ I also have experience with **HTML**, **CSS**, **Java**, **Python**, **Mysql**, 
   </tr>
 </table>
 
----
-
 ## Technologies
 
 <div align="center">
@@ -64,8 +60,6 @@ I also have experience with **HTML**, **CSS**, **Java**, **Python**, **Mysql**, 
   <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=26&pause=2000&color=8B0000&center=true&vCenter=true&width=600&lines=Uchiha+Itachi;i+love+you,+Brother.;Seek+Paleblood+to+transcend+the+Hunt." alt="Typing SVG"/>
 </div>
 
----
-
 ## Statistics
 
 <div align="center">
@@ -74,19 +68,15 @@ I also have experience with **HTML**, **CSS**, **Java**, **Python**, **Mysql**, 
 
 </div>
 
----
-
 ## 🕯️ Bonfires Lit — Education
 
 | | Course | Status |
 |:---:|:---|:---:|
-| ◈ | Web | 🔄 In Progress |
-| ◈ | POO | 🔄 In Progress |
+| ◈ | Web | ✅ Complete |
+| ◈ | POO | ✅ Complete |
 | ◈ | Mysql | ✅ Complete |
 | ◈ | Prog. Est. | ✅ Complete |
 | ◈ | Int. Prog. | ✅ Complete |
-
----
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/llMat1/llMat1/main/itachimorte.jpg" width="100%" alt="banner"/>
